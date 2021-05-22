@@ -16,4 +16,4 @@
 
 ### Bottom side
 
-The main component locates at the bottom of this module is the CR1220 battery holder. This button cell uses to back up the system time and alarm configuration.
+The main component locates at the bottom of this module is the CR1220 battery holder. This button cell uses to back up the system time and RTC configuration.

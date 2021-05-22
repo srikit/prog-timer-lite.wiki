@@ -12,4 +12,8 @@
 
 5. In-circuit programming port to attach the ST-LINK/V2 USB debugger/programmer. (Refer [Firmware](Firmware) section of this documentation for more details.)
 
-6. JP201 jumper, which is used to re-flash the MCU.
+6. _JP201_ jumper, which is used to re-flash the MCU. (Refer [Firmware](Firmware) section of this documentation for more details.)
+
+### Bottom side
+
+The main component locates at the bottom of this module is the CR1220 battery holder. This button cell uses to back up the system time and alarm configuration.

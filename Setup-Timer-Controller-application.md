@@ -8,7 +8,7 @@ The _Timer Controller_ application needs a serial device path to establish the s
 
 After obtaining the above information, start the _Timer Controller_ application and follow the below-mentioned steps to establish the connectivity with the timer controller.
 
-1. Enter the device serial path into the text field at the toolbar and press _Connect_ button.
+1. Enter the device serial path into the text field at the toolbar and press [_Connect_](https://github.com/srikit/timer-controller/wiki/Timer-Programmer-toolbar) button.
 2. After establishing the connection, the application list down all available timer configurations in the main window.
 3. In case of communication error, restart the _Timer Controller_ application with superuser privileges.
 

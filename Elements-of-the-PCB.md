@@ -16,4 +16,6 @@
 
 ### Bottom side
 
+![PCB bottom view](images/bottom-view.jpg)
+
 The main component locates at the bottom of this module is the CR1220 battery holder. This button cell uses to back up the system time and RTC configuration.

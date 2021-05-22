@@ -20,7 +20,7 @@ The compiled firmware files are also available to download at the [release](http
 
 ### Flash firmware
 
-Due to the lack of the RESET pin of the STM8S001J3M MCU, the firmware uploading process is slightly different from the usual STM8 flashing procedure. To minimize the complexity, we recommend soldering and flashing the MCU before installing any other component to the PCB. 
+Due to the lack of the _RESET_ pin of the STM8S001J3M MCU, the firmware uploading process is slightly different from the usual STM8 flashing procedure. To minimize the complexity, we recommend soldering and flashing the MCU before installing any other component to the PCB. 
 
 To flash the firmware attach ST-LINK/V2 USB programmer to the _J201_ using a 4-pin pogo probe cable.
 

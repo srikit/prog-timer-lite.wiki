@@ -22,7 +22,7 @@ The compiled firmware files are also available to download at the [release](http
 
 Due to the lack of the RESET pin of the STM8S001J3M MCU, the firmware uploading process is slightly different from the usual STM8 flashing procedure. To minimize the complexity, we recommend soldering and flashing the MCU before installing any other component to the PCB. 
 
-To flash the firmware attach ST-LINK/V2 USB programmer to the J201 using a 4-pin pogo probe cable.
+To flash the firmware attach ST-LINK/V2 USB programmer to the _J201_ using a 4-pin pogo probe cable.
 
 ![Firmware upload ports](images/prog-timer-firmware.jpg)
 
@@ -37,4 +37,4 @@ To flash the firmware, issue the following command:
 
 **It is vital to issue the above commands within few seconds of the ST-LINK power-up**. The MCU leaves the programming mode after 4 to 5 seconds from the power-up.
 
-If the PCB is already populated and the firmware update fails, cut-and-open the JP201 jumper and flash the MCU. After the firmware update, close the JP201 jumper again.
+If the PCB is already populated and the firmware update fails, cut-and-open the _JP201_ jumper and flash the MCU. After the firmware update, close the _JP201_ jumper again.

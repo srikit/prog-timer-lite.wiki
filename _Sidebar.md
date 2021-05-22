@@ -7,5 +7,5 @@
 - [Setup Timer Controller application](Setup-Timer-Controller-application)
 - [Dimensions and measurements](Dimensions-and-measurements)
 - [Schematic](https://github.com/srikit/prog-timer-lite/blob/main/design/prog-timer-lite.pdf)
-- [Timer Controller Wiki](https://github.com/srikit/timer-controller/wiki)
+- [Timer Controller Wiki :bookmark: ](https://github.com/srikit/timer-controller/wiki)
 - [License](License)
